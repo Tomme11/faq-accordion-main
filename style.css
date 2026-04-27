@@ -1,0 +1,76 @@
+@keyframes rotation {
+    0%{transform:rotate(0deg);}
+    100%{transform: rotate(360deg);}
+}
+@keyframes translation {
+    0%{transform: translateY(-200px);}
+   
+    100%{transform: translateY(0px);}
+}
+.logo{
+    animation: rotation 2s linear infinite;
+}
+body{
+    margin: 0;
+    background: hsl(275, 100%, 97%);
+    font-family: sans-serif;
+}
+header{
+    background-image:url("assets/images/background-pattern-desktop.svg");
+    height: 300px;
+    width: 100%;
+}
+main{
+    border:none;
+    animation: translation 4s  ease-in;
+    width: 600px;
+    margin: auto;
+    margin-top: -150px;
+    background: hsl(0, 100%, 100%);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px rgba(0, 0,0, 0.3);
+}
+.question{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.head-title{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.moins{
+    display: none;
+}
+.hidden{
+    display: none;
+}
+.answer{
+    display: none;
+}
+.answer.active{
+    display: block;
+}
+p{
+    color: hsl(292, 16%, 49%);
+}
+h4:hover{
+    color:hsl(292, 80%, 49%) ;
+}
+h4,h1{
+    color: hsl(292, 42%, 14%);
+}
+/*Phone*/
+@media (max-width:768px) {
+    header{
+        background-image: url("assets/images/background-pattern-mobile.svg");
+    }
+    main{
+        width: 300px;
+    }
+    
+}
